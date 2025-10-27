@@ -5,5 +5,9 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+Hi, I'm Clément.
+I work on the strange problems of digital identity: what it is to us humans and societies. What it means to *be* online
+without diluting ourselves in the vast data oceans.
+
+Here, you'll find offshoots of my explorations in that space, from think pieces to small experiments.
+I thrive where writing code requires referring to philosophy, sociology, and politics more than to technical documentation.
